@@ -1,0 +1,138 @@
+@import url("main_fr.css");
+#content_hp {
+	width: 840px; padding-left: 172px; float: left; padding-bottom: 0px; margin-left: 10px; padding-top: 10px
+}
+#logipub {
+	width: 840px; padding-left: 55px; float: left; padding-bottom: 0px; margin-left: 10px;
+}
+#logipub p {
+	font-size: 80%; text-align: justify; color: #585858
+}
+#hauteurpage {
+	float: left; background-color: #FFFFFF; MARGIN: 0px 7px; width: 956px; height: 1009px; 
+}
+#products {
+	float: left; display: inline; margin-top: 0px; margin-left: 51px; width: 855px; height: 292px
+}
+#products2 {
+	float: left; display: inline; margin-top: 0px; margin-left: 51px; width: 855px; height: 302px
+}
+#products3 {
+	float: left; display: inline; margin-top: 0px; margin-left: 51px; width: 855px; height: 302px
+}
+#title {
+	float: left; display: block; padding-bottom: 5px; padding-top: 5px; font-size: 80%; font-weight: bold; color: #FFFFFF; font-family: Verdana, Arial, Helvetica, sans-serif; vertical-align: inherit; text-align: center; text-decoration: none; text-transform: uppercase
+}
+#title2 {
+	float: left; display: block; padding-bottom: 5px; padding-top: 5px; font-size: 80%; font-weight: bold; color: #FFFFFF; font-family: Verdana, Arial, Helvetica, sans-serif; vertical-align: inherit; text-align: center; text-decoration: none; text-transform: uppercase
+}
+#title3 {
+	float: left; display: block; padding-bottom: 5px; padding-top: 5px; font-size: 80%; font-weight: bold; color: #FFFFFF; font-family: Verdana, Arial, Helvetica, sans-serif; vertical-align: inherit; text-align: center; text-decoration: none; text-transform: uppercase
+}
+#title4 {
+	float: left; display: block; padding-bottom: 5px; padding-top: 5px; font-size: 80%; font-weight: bold; color: #FFFFFF; font-family: Verdana, Arial, Helvetica, sans-serif; vertical-align: inherit; text-align: center; text-decoration: none; text-transform: uppercase
+}
+#title5 {
+	float: left; display: block; padding-bottom: 5px; padding-top: 5px; font-size: 80%; font-weight: bold; color: #FFFFFF; font-family: Verdana, Arial, Helvetica, sans-serif; vertical-align: inherit; text-align: center; text-decoration: none; text-transform: uppercase
+}
+#title6 {
+	float: left; display: block; padding-bottom: 5px; padding-top: 5px; font-size: 80%; font-weight: bold; color: #FFFFFF; font-family: Verdana, Arial, Helvetica, sans-serif; vertical-align: inherit; text-align: center; text-decoration: none; text-transform: uppercase
+}
+#title7 {
+	float: left; display: block; padding-bottom: 5px; padding-top: 5px; font-size: 80%; font-weight: bold; color: #FFFFFF; font-family: Verdana, Arial, Helvetica, sans-serif; vertical-align: inherit; text-align: center; text-decoration: none; text-transform: uppercase
+}
+#titleNew {
+	float: left; display: block; padding-bottom: 5px; padding-top: 5px; font-size: 80%; font-weight: bold; color: #FFFFFF; font-family: Verdana, Arial, Helvetica, sans-serif; vertical-align: inherit; text-align: center; text-decoration: none
+}
+.width1 { width: 200px}
+.width2 { width: 420px}
+.width3 { width: 320px}
+.z0 { background-color: #04B395}
+.z1 { background-color: #005DA1}
+.z2 { background-color: #00AB41}
+.z3 { background-color: #BE3007}
+.z5 { background-color: #000000}
+.z6 { background-color: #F58024}
+.z7 { background-color: #A52024}
+.z8 { background-color: #2520A4}
+.z9 { background-color: #ACA7DF}
+#cellkonvertor {
+	float: left; display: block; margin-left: 0px; width: 320px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cellkontextviewer {
+	float: left; display: block; margin-left: 0px; width: 320px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cell1 {
+	float: left; display: block; margin-left: 0px; width: 200px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cell2 {
+	float: left; display: block; margin-left: 0px; width: 320px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cell3 {
+	float: left; display: block; margin-left: 0px; width: 200px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cell4 {
+	float: left; display: block; margin-left: 0px; width: 320px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cell5 {
+	float: left; display: block; margin-left: 0px; width: 320px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cell6 {
+	float: left; display: block; margin-left: 0px; width: 200px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cell7 {
+	float: left; display: block; margin-left: 0px; width: 200px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cellVide {
+	float: left; display: block; margin-left: 0px; width: 320px; height: 260px; background-repeat: no-repeat; font-size: 65%; font-weight: normal; font-family: Verdana, Arial, Helvetica, sans-serif; text-align: center; text-decoration: none
+}
+#cellkonvertor a, #cellkontextviewer a, #cell1 a, #cell2 a, #cell3 a, #cell4 a, #cell2 a, #cell7 a, #cellVide a {
+	font-weight: bold; color: #3177a7; text-decoration: none
+}
+#cellkonvertor a:hover, #cellkontextviewer a:hover, #cell a:hover, #cell2 a:hover {
+	font-weight: bold; color: #fe7d00; text-decoration: none
+}
+.descro {
+	clear: both; float: left; display: inline; margin-left: 20px; margin-top: 5px; width: 280px; height: 8px; text-decoration: none
+}
+.descro2 {
+	clear: both; float: left; display: inline; margin-left: 20px; margin-top: 5px; width: 280px; height: 8px; text-decoration: none
+}
+
+.logotxtkonvertor {
+	float: left; display: block; margin-left: 10px; margin-top: 10px; width: 297px; height: 200px
+}
+
+.logotxtvide {
+	float: left; display: block; margin-left: 10px; margin-top: 20px; width: 297px; height: 213px
+}
+.logotxt3 {
+	float: left; display: block; margin-left: 10px; margin-top: 20px; width: 320px; height: 185px
+}
+.bastxt {
+	float: left; display: block; background-image: url(img/logipole.png); background-repeat: no-repeat; 
+	margin-left: 10px; margin-right: 20px; margin-top: 0px; margin-bottom: 20px; width: 80px; height: 80px
+}
+.facebook {
+	clear: both; float: left; display: inline; margin-left: 40px; margin-top: 15px; width: 590px; height: 8px; text-decoration: none
+}
+.ci1 {
+	background-image: url(img/konvertor_banner.png); margin-left: 40px; width: 320px; height: 260px
+}
+.ci2 {
+	background-image: url(img/kontextviewer.png); margin-left: 40px; width: 320px; height: 260px
+}
+.ci3 {
+	background-image: url(img/konvertor_banner.png); margin-left: 40px; width: 320px; height: 260px
+}
+
+.ciVide {
+	margin-left: 40px; width: 420px; height: 260px
+}
+.c1 {
+	background-color: #D7D7D7
+}
+.c6 {
+	background-color: #E6E6E6
+}
+

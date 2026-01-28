@@ -1,0 +1,73 @@
+ul.vbULjvaft {
+  position: absolute;
+  visibility: hidden;
+}
+.vbULjvaft {
+  position: absolute;
+  visibility: hidden;
+  display: block;
+  overflow: auto;
+  font-size: 1px;
+  padding: 2px;
+  margin: 0px;
+  border: 1px solid #8A867A;
+  background-color: #EFEDDE;
+  opacity:1.00;
+  filter:progid:DXImageTransform.Microsoft.Alpha(opacity=100);
+}
+.vbULjvaft table {
+  border-collapse: separate;
+  border-spacing: 0px;
+}
+.vbULjvaft tr {
+  font-size: 1px;
+  cursor: pointer;
+  background-color: #EFEDDE;  
+}
+.vbULjvaft tr.over {
+  background-color: #C1D2EE;
+}
+.vbULjvaft td {
+  border: 1px solid #EFEDDE;
+  padding: 3px;
+  text-align: left;
+}
+.vbULjvaft tr.over td {
+  border-color: #316AC5;
+}
+.vbULjvaft td a {
+  font-family: Tahoma;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: normal;
+  color: #000000;
+  text-decoration: none;
+}
+.vbULjvaft tr.over a {
+  font-family: Tahoma;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: normal;
+  color: #000000;
+  text-decoration: none;
+}
+.vbULjvaft tr.popup {
+  background-color: #C1D2EE;
+}
+.vbULjvaft tr.popup td {
+  border-color: #316AC5;
+}
+.vbULjvaft tr.popup a {
+  font-family: Tahoma;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: normal;
+  color: #000000;
+  text-decoration: none;
+}
+.vbULjvaft tr.separator div {
+  border-style: solid none none none;
+  height: 0px;
+  border-width: 1px;
+  border-color: #8A867A;
+}

@@ -1,0 +1,50 @@
+#  Generated or modified by Produhost (c)DRI 2005 at 2006 Dec 02 at 12:49:08 Pid=[03690]
+order allow,deny
+deny from 148.221.
+deny from 170.44.58.
+deny from 206.188.193.165.
+
+deny from .ipt.aol.com
+deny from fw.perstorp.seths.se
+deny from lan.e-wroc.com
+
+deny from kablonet.com.tr
+deny from ac87e13c.ipt.aol.com
+deny from ac81912b.ipt.aol.com
+deny from acc065f6.ipt.aol.com
+
+deny from client245.fbos1.hawkcommunications.com
+deny from .telepac.pt
+deny from cegep.cdrummond.qc.ca
+deny from ic10003.ic.isu.ru
+deny from .gega.net
+deny from .adelphia.net
+deny from .overta.ru
+deny from .wplus.net
+deny from .theplanet.com
+deny from .proxycache.rima-tde.net
+deny from .ji-net.com
+deny from .bona.us
+deny from .overta.ru
+deny from .ji-net.com
+deny from bona.us
+deny from .stalcom.net
+deny from m1-d18.vol.pools.stalcom.net
+deny from dialup-88.esoo.ru
+deny from dialup09.sl.km.ua
+deny from dialup-223.esoo.ru
+deny from .esoo.ru
+
+deny from .ar
+deny from .kg
+deny from .ru
+deny from .rr.com
+
+# BLOCAGE ASPIRATEUR DE SITE
+
+
+allow from all
+
+RewriteEngine on
+
+

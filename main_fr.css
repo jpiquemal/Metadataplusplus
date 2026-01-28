@@ -1,0 +1,271 @@
+html {
+	border-top-width: 0px; padding-right: 0px; padding-left: 0px; border-left-width: 0px; FONT-SIZE: 100%; border-bottom-width: 0px; padding-bottom: 0px; margin: 0px; vertical-align: baseline; padding-top: 0px; font-family: inherit; border-right-width: 0px; outline: 0
+}
+body {
+	border-top-width: 0px; border-left-width: 0px; border-bottom-width: 0px; border-right-width: 0px; outline: 0; vertical-align: baseline; padding-right: 0px; padding-left: 0px; padding-bottom: 0px; margin: 0px; padding-top: 0px; font-family: Verdana, Arial, Helvetica, sans-serif; background-color: #dbdbdb
+}
+div {
+	border-top-width: 0px; padding-right: 0px; padding-left: 0px; border-left-width: 0px; FONT-SIZE: 100%; border-bottom-width: 0px; padding-bottom: 0px; margin: 0px; vertical-align: baseline; padding-top: 0px; border-right-width: 0px; outline: 0
+}
+#page {
+	padding-right: 0px; padding-left: 0px; background-image: url(img/css/bkgr.gif); padding-bottom: 0px; MARGIN-RIGHT:auto; margin-left:auto; width: 970px; padding-top: 0px; background-repeat: repeat-y
+}
+#top {
+	padding-right: 10px; padding-left: 10px; padding-bottom: 4px; padding-top: 4px; margin: 0px 7px; height: 100px
+}
+
+div#top H1 {
+	FLOAT: left; margin-left: 25px; margin-top: 17px; width: 472px
+}
+DIV#top H1 a {
+	DISPLAY: block; BACKGROUND: url(img/css/konvertor.png) no-repeat; WIDTH: 471px; HEIGHT: 178px
+}
+DIV#top H1 a span {
+	FLOAT: right; MARGIN-RIGHT: 25px; MARGIN-TOP: 3px; WIDTH: 270px; HEIGHT: 12px; display: inline; 
+	FONT-SIZE: 10px; color: rgb(90,90,90); TEXT-ALIGN: right;
+}
+#topmenu {
+	FLOAT: right; MARGIN-RIGHT: 15px; margin-top: 3px; width: 270px; height: 12px; display: inline; 
+	FONT-SIZE: 10px; color: rgb(90,90,90); TEXT-ALIGN: right; font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+#topmenu a {
+	FONT-SIZE: 10px; color: rgb(90,90,90); TEXT-ALIGN: right; TEXT-DECORATION: none
+}
+#topmenu a:hover {
+	TEXT-DECORATION: underline; color: #F58120
+}
+#langselect-txt {
+	CLEAR: right; FLOAT: right; display: inline; MARGIN-RIGHT: 26px; margin-top: 20px; width: 420px; height: 12px; display: inline; FONT-SIZE: 12px; color: rgb(90,90,90); TEXT-ALIGN: right; font-family: Verdana, Arial, Helvetica, sans-serif
+}
+#langselect-txt a {
+	FONT-SIZE: 12px; color: rgb(90,90,90); TEXT-ALIGN: right
+}
+#langselect-txt a:hover {
+	color: #F58120
+}
+#langselect {
+	 CLEAR: right; FLOAT: right; display: inline; MARGIN-RIGHT: 55px; margin-top: 20px; width: 50px; height: 5px
+}
+.download {
+	FLOAT: left; display: block; margin-left: 5px; background-image: url(img/css/btn-download.png); width: 219px; height: 71px; background-repeat: no-repeat
+}
+.buynow {
+	FLOAT: left; display: block; margin-left: 12px; background-image: url(img/css/btn-buy_en.png); width: 219px; height: 71px; background-repeat: no-repeat
+}
+
+#menu {
+  background: url(img/css/menubkg.gif) no-repeat left top; margin-left: 7px; margin-bottom: 0px; height: 30px;
+  list-style: none; font-family: Verdana, Arial, Helvetica, sans-serif;
+  padding: 0
+}
+#menu ul {
+  list-style: none;
+  margin: 0px; 
+  padding: 0;
+  border: 1px solid rgb(110,110,110);
+  background: #dbdbdb;
+  FLOAT: left;
+  width: 100%
+}
+#menu li {
+  FLOAT: left;
+  position: relative
+}
+#menu li ul {
+  display: none; 
+  position: absolute;
+  TEXT-ALIGN: left;
+  padding: 0px;
+  width: 230px	/* largeur max d'un item de menu */
+}
+#menu li li a {
+  width: 190px; /* largeur du menu avec souris dessus */
+  background: none
+}
+#menu li:hover ul, #menu li.jshover ul {
+  display: block
+}
+#menubkg {
+	padding-left: 150px; TEXT-ALIGN: center
+}
+#menubkg div {
+	background: url(img/css/menusepr.gif) no-repeat right top; FLOAT: left; height: 30px
+}
+#menubkg div#selected {
+	background: url(img/css/menubkg_sel.gif) no-repeat right top
+}
+#menubkg div a {
+	padding-right: 20px; display: block; padding-left: 20px; font-weight: bold; FONT-SIZE: 11px; padding-bottom: 6px; color: rgb(90,90,90); padding-top: 5px; TEXT-DECORATION: none
+}
+#menubkg div a:hover {
+	background: url(img/css/menuhover.gif) no-repeat right top
+}
+#menubkg div#selected a:hover {
+	cursor: hand
+}
+#main {
+	background-position: left 1%; FLOAT: left; background-image: url(img/css/sidebarbg.gif); width: 963px; background-repeat: repeat-y
+}
+#content {
+	width: 690px; padding-right: 10px; padding-left: 20px; FLOAT: left; padding-bottom: 10px; margin: 10px; padding-top: 10px
+}
+#content_fm {
+	width: 910px; padding-right: 10px; padding-left: 20px; FLOAT: left; padding-bottom: 10px; margin: 10px; padding-top: 10px
+}
+
+#content h1, #content_hp h1 {
+	margin: 0px 0px 10px 0px; padding: 0px;
+	font-weight: normal; FONT-SIZE: 18pt; color: #000000; font-style: normal; font-family: "Trebuchet MS", Trebuchet, Verdana, Arial, Helvetica, sans-serif; text-align: left; TEXT-DECORATION: none;
+}
+#content h2 {
+	FONT-SIZE: 90%; padding-bottom: 0.5em; margin: 0px; color: #3177a7; padding-top: 1em
+}
+#content h3 {
+	FONT-SIZE: 80%; font-weight: bold; margin: 0px; color: #585858
+}
+#content p {
+	FONT-SIZE: 80%; TEXT-ALIGN: justify; color: #585858
+}
+#content .rite {
+	TEXT-ALIGN: right !important; white-space:nowrap
+}
+#content .left {
+	TEXT-ALIGN: left !important; white-space:nowrap
+}
+#content .small {
+	FONT-SIZE: 70%
+}
+#content .petite {
+	FONT-SIZE: 70%; TEXT-ALIGN: center
+}
+#content .faqtopic {
+	font-weight: bold; color: #990000; TEXT-DECORATION: none
+}
+#content p a {
+	font-weight: bold; color: #3177a7; TEXT-DECORATION: none
+}
+#content p a:hover {
+	font-weight: bold; color: #fe7d00; TEXT-DECORATION: none
+}
+#content li a {
+	font-weight: bold; color: #3177a7; TEXT-DECORATION: none
+}
+#content li a:hover {
+	font-weight: bold; color: #fe7d00; TEXT-DECORATION: none
+}
+#content ul {
+	margin-top: 0px; FONT-SIZE: 80%; margin-bottom: 0px; padding-bottom: 0.5ex; color: #585858; padding-top: 0.5ex
+}
+#content ol {
+	margin-top: 0px; FONT-SIZE: 80%; margin-bottom: 0px; padding-bottom: 0.5ex; color: #585858; padding-top: 0.5ex
+}
+#rightbar ol {
+	margin-top: 0px; FONT-SIZE: 80%; margin-bottom: 0px; padding-bottom: 0.5ex; color: #585858; padding-top: 0.5ex
+}
+#content td {
+	FONT-SIZE: 80%; padding-bottom: 0.5ex; margin: 0px; color: #585858; padding-top: 0px
+}
+#content td a {
+	font-weight: bold; color: #3177a7; TEXT-DECORATION: none
+}
+#content td a:hover {
+	font-weight: bold; color: #fe7d00; TEXT-DECORATION: none
+}
+.content-link {
+	margin-left: 25px; padding: 0.2em 0em 0.2em 0em
+}
+.content-title2 {
+	margin: 0em 0em 0.5em 0em; padding: 0.2em 0em 0.2em 0em; border-bottom: solid 2px #3177a7
+}
+.pagetitle {
+	margin: 0px 0px 10px 0px; padding: 0px; vertical-align: top;
+}
+.pricelist, .info
+{
+	border-collapse: collapse; width:100%
+}
+.pricelist tr td, .pricelist tr th
+{
+	padding: 5px 10px; TEXT-ALIGN: left; border-bottom: 1px solid #d8d8d8
+}
+.pricelist tr th
+{
+	background: #eee;
+}
+.pricelist tr th.type, .info tr th
+{
+	background: none; FONT-SIZE: 0.9em; color: #3177a7
+}
+.info tr td, .info tr th
+{
+	padding: 5px 10px; TEXT-ALIGN: center; border-bottom: 1px solid #d8d8d8
+}
+#menucolonnegauche {
+	padding-left: 20px; margin-top: 15px; FLOAT: left; width: 180px
+}
+.sidemenu ul {	
+	FLOAT: left; list-style: none; width: 165px; margin: 0px; padding: 0px; border-bottom: solid 1px rgb(200,200,200)
+}	
+.sidemenu li {
+	margin: 0px; padding: 0px;
+}
+.sidemenu li.title {
+	vertical-align: top; margin: 0px; padding: 5px 7px 10px 5px; text-transform: uppercase; color: rgb(175,175,175); font-weight: bold; font-weight: bold; FONT-SIZE: 13pt; TEXT-DECORATION: none
+}
+.sidemenu li.group a {
+	display: block; min-height: 1.5em; margin: 0px; padding: 3px 7px 2px 10px; border-top: solid 1px rgb(200,200,200); border-left: solid 5px rgb(235,235,235); TEXT-DECORATION: none; font-weight: bold; FONT-SIZE: 10pt
+}
+* html .sidemenu li.group a {
+	height: 1.5em
+}
+.sidemenu li a {
+	display: block; min-height: 1.5em; margin: 0px; padding: 3px 7px 2px 10px; border-left: solid 5px rgb(235,235,235); color: rgb(110,110,110); TEXT-DECORATION: none; FONT-SIZE: 100%; FONT-SIZE: 10pt
+}
+* html .sidemenu li a {
+	height: 1.5em
+}
+.sidemenu li.group a:hover {
+	border-left: solid 5px rgb(175,175,175); background-color: rgb(225,225,225); TEXT-DECORATION: none
+}
+.sidemenu li.group .selected {
+	border-left: solid 5px rgb(175,175,175); color: #034C79; background-color: rgb(225,225,225); TEXT-DECORATION: none
+}
+.sidemenu a:hover {
+	border-left: solid 5px #F58120; color: #034C79; background-color: rgb(225,225,225); TEXT-DECORATION: none
+}
+.sidemenu .selected {
+	border-left: solid 5px #F58120; font-weight: bold; TEXT-DECORATION: none
+}
+.sidemenu li.space {
+	display: block; min-height: 2.0em; margin: 0px; padding: 13px 7px 2px 10px; 
+	border-top: solid 1px rgb(200,200,200);
+	TEXT-DECORATION: none; font-weight: bold; FONT-SIZE: 10pt; color: #F58024;
+}
+.sidemenu-align {
+	TEXT-ALIGN: left
+}
+.sidemenu-font {
+	font-family: Verdana, Lucida, Helvetica, sans-serif; 
+	font-style: normal; color: #333000; TEXT-DECORATION: none;  FONT-SIZE: 10pt
+}
+#footer {
+	CLEAR: both; padding-right: 0px; background-position: 50% bottom; padding-left: 0px; background-image: url(img/css/footerbg.gif); padding-bottom: 0px; margin: 0px 7px; padding-top: 4px; background-repeat: repeat-x; background-color: #1E5F87; TEXT-ALIGN: center
+}
+#footer p {
+	padding-right: 4px; padding-left: 4px; font-family: Verdana, Arial, Helvetica, sans-serif; FONT-SIZE: 11px; padding-bottom: 4px; margin: 0px; color: #ffffff; padding-top: 4px
+}
+#footer a {
+	color: #ffffff; TEXT-DECORATION: none
+}
+#footer a:hover {
+	color: #ffffff; TEXT-DECORATION: underline
+}
+#haut {
+	background-position: left bottom; FONT-SIZE: 1px; width: 970px; background-repeat: no-repeat; height: 5px
+}
+#base {
+	background-position: left bottom; FONT-SIZE: 1px; background-image: url(img/css/basement.gif); width: 970px; background-repeat: no-repeat; height: 17px
+}
+.tds {
+	border: #666666 1px solid; PADDING: 12px; FONT-SIZE: 11px; font-family: verdana, arial, helvetica, sans-serif
+}
